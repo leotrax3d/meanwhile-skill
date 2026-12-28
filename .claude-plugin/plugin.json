@@ -1,0 +1,10 @@
+{
+  "name": "meanwhile",
+  "version": "0.1.0",
+  "description": "Runs long commands in the background and keeps Claude working on the task while they finish.",
+  "author": { "name": "leotrax3d", "url": "https://github.com/leotrax3d" },
+  "homepage": "https://github.com/leotrax3d/meanwhile-skill",
+  "repository": "https://github.com/leotrax3d/meanwhile-skill",
+  "license": "MIT",
+  "keywords": ["background", "long-running", "builds", "tests", "hooks", "productivity"]
+}

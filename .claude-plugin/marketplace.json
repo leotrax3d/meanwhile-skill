@@ -1,0 +1,12 @@
+{
+  "name": "meanwhile-skill",
+  "description": "Home of the meanwhile plugin",
+  "owner": { "name": "leotrax3d" },
+  "plugins": [
+    {
+      "name": "meanwhile",
+      "source": "./",
+      "description": "Runs long commands in the background and keeps Claude working on the task while they finish."
+    }
+  ]
+}
